@@ -1,0 +1,14 @@
+---
+title: "The Badge Check Gates"
+author: "Morde Bernstein"
+date: "4/21/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+I run a tournament series for Pokemon Close Combat (a 2d pokemon fighting game), the wiki to which can be found here: https://mizuumi.wiki/w/Pokemon:_Close_Combat. I plan to rename the tournament series to the Badge Check Gates when the new update releases soon.
+
+To learn about my upcoming jazz concert, click [here](website-structure-1.html).

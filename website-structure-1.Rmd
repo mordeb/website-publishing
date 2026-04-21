@@ -1,0 +1,15 @@
+---
+title: "Jazz concert"
+author: "Morde Bernstein"
+date: "4/16/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+In a few days, I have my Jazz big band concert. I'm excited, especially since my parents will be visiting for it!
+Unfortunately, they don't have a livestream, so here's a link to when it'll happen: https://www.muhlenberg.edu/muhlenberg-experience/arts-at-muhlenberg/music-performances/
+
+To read about the tournament series I have planned, click [here](website-structure-2.html). 
